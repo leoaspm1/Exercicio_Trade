@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reflexão Fibonacci</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .example {
+      margin-bottom: 30px;
+    }
+    .question {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    .submit-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .submit-btn:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Reflexão sobre Retração de Fibonacci</h1>
+
+    <div class="example">
+      <div class="question">Exemplo 1: Qual seria a correção mais provável para $100.000?</div>
+      <div class="options">
+        <label><input type="radio" name="ex1"> $50.000 (50%)</label>
+        <label><input type="radio" name="ex1"> $61.800 (61.8%)</label>
+      </div>
+    </div>
+
+    <div class="example">
+      <div class="question">Exemplo 2: Qual seria a correção mais provável para $122.000?</div>
+      <div class="options">
+        <label><input type="radio" name="ex2"> $61.000 (50%)</label>
+        <label><input type="radio" name="ex2"> $75.396 (61.8%)</label>
+      </div>
+    </div>
+
+    <div class="example">
+      <div class="question">Exemplo 3: Qual seria a correção mais provável para $133.000?</div>
+      <div class="options">
+        <label><input type="radio" name="ex3"> $66.500 (50%)</label>
+        <label><input type="radio" name="ex3"> $82.194 (61.8%)</label>
+      </div>
+    </div>
+
+    <button class="submit-btn">Enviar Respostas</button>
+  </div>
+</body>
+</html>
